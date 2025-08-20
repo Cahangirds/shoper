@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Məhsul Mağazası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Məhsul Mağazası</h1>
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="">Kateqoriya seç</option>
+        <option value="Ayaqqabı">Ayaqqabı</option>
+        <option value="Geyim">Geyim</option>
+        <option value="Çanta">Çanta</option>
+        <option value="Elektronika">Elektronika</option>
+      </select>
+      <select id="colorFilter">
+        <option value="">Rəng seç</option>
+        <option value="Qara">Qara</option>
+        <option value="Ağ">Ağ</option>
+        <option value="Mavi">Mavi</option>
+        <option value="Qırmızı">Qırmızı</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div id="productList" class="product-grid"></div>
+  </main>
+
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="">
+      <p id="modalDescription"></p>
+      <p><strong>Qiymət: </strong><span id="modalPrice"></span> AZN</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

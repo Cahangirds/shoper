@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "name": "Kişi Ayaqqabı",
+    "price": 75,
+    "category": "Ayaqqabı",
+    "color": "Qara",
+    "image": "https://topbrands.az/data/img/202112/242/medium_h7c9c83c6761446af89076f141d1a7f37f.webp",
+    "description": "Rahat və şık kişi ayaqqabısı."
+  },
+  {
+    "id": 2,
+    "name": "Qadın Ayaqqabı",
+    "price": 85,
+    "category": "Ayaqqabı",
+    "color": "Ağ",
+    "image": "https://strgimgr.umico.az/sized/280/576350-0904dc774099d42ff4b06d7c7c7c118e.jpg",
+    "description": "Modern qadın ayaqqabısı."
+  },
+  {
+    "id": 3,
+    "name": "Kişi Köynək",
+    "price": 45,
+    "category": "Geyim",
+    "color": "Mavi",
+    "image": "https://strgimgr.umico.az/sized/280/833878-febda34142fed6bda2801eab69bdc24d.jpg",
+    "description": "Pamuklu kişi köynəyi."
+  },
+  {
+    "id": 4,
+    "name": "Qadın Çanta",
+    "price": 120,
+    "category": "Çanta",
+    "color": "Qırmızı",
+    "image": "https://www.arizon.az/storage/photos/3/ABCANTAQADIN/gucci1961red/IMG_1748.JPG",
+    "description": "Şık qadın çantası."
+  },
+  {
+    "id": 5,
+    "name": "Telefon",
+    "price": 1200,
+    "category": "Elektronika",
+    "color": "Qara",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRnAqG2FUNO1wlkzMDNuRRtDeZD5DoNjWKQ&s",
+    "description": "Son model smartfon."
+  },
+  {
+    "id": 6,
+    "name": "Qulaqlıq",
+    "price": 150,
+    "category": "Elektronika",
+    "color": "Ağ",
+    "image": "https://kontakt.az/media/catalog/product/cache/a252e3db3d11365dd1457895056a5f34/1/0/1000-35-1_1.jpg",
+    "description": "Bluetooth qulaqlıq."
+  },
+  {
+    "id": 7,
+    "name": "Kişi Şalvar",
+    "price": 60,
+    "category": "Geyim",
+    "color": "Qara",
+    "image": "https://cdn2.emporium.az/i/p/500/161876-p1eune8rlv157u1ptb1t7k138vutn9.jpg",
+    "description": "Rahat kişi şalvarı."
+  },
+  {
+    "id": 8,
+    "name": "Qadın Don",
+    "price": 90,
+    "category": "Geyim",
+    "color": "Qırmızı",
+    "image": "https://strgimgr.umico.az/sized/840/352745-34ba4ac1934d2599a7d3be2f1fc7673f.jpg",
+    "description": "Zərif qadın donu."
+  },
+  {
+    "id": 9,
+    "name": "Ağıllı Saat",
+    "price": 300,
+    "category": "Elektronika",
+    "color": "Qara",
+    "image": "https://evimizstore.az/storage/19620/conversions/a03e40498ac83e9ad0803b1704474644-md.jpg",
+    "description": "Suya davamlı ağıllı saat."
+  },
+  {
+    "id": 10,
+    "name": "Uşaq Ayaqqabı",
+    "price": 55,
+    "category": "Ayaqqabı",
+    "color": "Mavi",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz8NWI6n7r6LVoweilHkAOeDTj3vQm21Nu_w&s",
+    "description": "Rahat və keyfiyyətli uşaq ayaqqabısı."
+  }
+
+
+]
